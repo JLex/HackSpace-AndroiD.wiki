@@ -1,4 +1,4 @@
-# HackSpace Android - Core UPgrade 2017
+# HackSpace Android - CUP 2017
 
 
 ![logo_hackspace](https://raw.githubusercontent.com/NestorPlasencia/rm_images/master/logo_hackspace.png)
