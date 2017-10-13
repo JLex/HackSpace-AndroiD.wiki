@@ -3,7 +3,7 @@
 
 ![logo_hackspace](https://raw.githubusercontent.com/NestorPlasencia/rm_images/master/logo_hackspace.png)
 
-Documentación que te ayudará a desarrollar los Retos de cada semana de entrenamiento Android.
+Documentación que te ayudará a desarrollar los Retos de cada semana de entrenamiento.
 
 ***
 
