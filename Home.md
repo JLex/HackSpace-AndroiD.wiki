@@ -8,6 +8,6 @@ Documentación que te ayudará a desarrollar los Retos de cada semana de entrena
 ***
 
 ## Semana 1
-* Introducción
+* [Intro](https://github.com/JLex/HackSpace-AndroiD/wiki/Introducci%C3%B3n)
 * Descarga e Instalación
 * 
