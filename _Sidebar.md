@@ -15,4 +15,4 @@
 - [Tablas]()
 - [Datos]()
 - [Registros]()
-- **[Reto: Registro]()**
+- **[Reto: Registro de Usuario]()**
