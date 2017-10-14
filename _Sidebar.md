@@ -8,7 +8,7 @@
 - [Controles]()
 - [Layouts]()
 - [Eventos]()
-- **[Reto: Login & Register UI]()**
+- **[Reto: Login UI]()**
 
 ### Semana 02
 - [SQLite]()
