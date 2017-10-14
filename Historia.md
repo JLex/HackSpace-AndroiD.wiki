@@ -1,4 +1,9 @@
 # CUP2017 Hackspace - Android
+
+<p align="center">
+	<img src="http://pngimg.com/download/26162" width="200" style="margin: 0 auto; display: block" />
+</p>
+
 ## Historia de Android
 
 - [¿Qué es Android?](#android-definicion)
@@ -50,7 +55,12 @@ Android es un Sistema Operativo basado en núcleo de Linux.
 
 ### Arquitectura Interna 
 
-[Arquitectura Interna](https://sites.google.com/site/swcuc3m/home/android/generalidades/2-2-arquitectura-de-android)
+[Arquitectura Interna (Detalle)](https://sites.google.com/site/swcuc3m/home/android/generalidades/2-2-arquitectura-de-android)
+
+
+<a id="android-versiones"><a/>
+
+### Versiones
 
 
 
