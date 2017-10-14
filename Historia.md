@@ -1,0 +1,58 @@
+# CUP2017 Hackspace - Android
+## Historia de Android
+
+- [¿Qué es Android?](#android-definicion)
+- [Características](#android-caracteristicas)
+- [Arquitectura Interna](#android-arquitectura-interna)
+- [Versiones](#android-versiones)
+
+
+<a id="android-definicion"><a/>
+
+### ¿Qué es Android?
+
+Android es un Sistema Operativo basado en núcleo de Linux.
+
+- Diseñado principalmente para dispositivos móviles: 
+	- Smartphones
+	- Tablets
+	- Relojes inteligentes
+	- Televisores
+	- Automóviles
+- Desarrollado en 2003 por Android Inc., empresa que Google respaldó económicamente y en 2005 compró.
+
+
+
+<a id="android-caracteristicas"><a/>
+
+### Características
+
+- Es de código abierto.
+- Núcleo basado en el kernel de Linux.
+- Se adapta a pantallas de mayor resolución.
+- Soporte de HTML5 y Adobe Flash Player.
+- Mensajería SMS y MMS.
+- Conexión Bluetooth.
+- Multitarea real de aplicaciones.
+- Soporte de software adicional: 
+	- Cámara de fotos y vídeo
+	- GPS
+	- Acelerómetro
+	- Giroscopio
+	- Magnetómetro
+	- Sensor de proximidad
+	- Sensor de presión
+	- Sensor de luz
+	- Termómetro
+
+
+<a id="android-arquitectura-interna"><a/>
+
+### Arquitectura Interna 
+
+[Arquitectura Interna](https://sites.google.com/site/swcuc3m/home/android/generalidades/2-2-arquitectura-de-android)
+
+
+
+
+
