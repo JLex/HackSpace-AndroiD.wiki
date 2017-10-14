@@ -70,7 +70,7 @@ Android es un Sistema Operativo basado en núcleo de Linux.
 
 ### Arquitectura Interna 
 
-En la siguiente imagen se muestra una visión global por capar de la arquitectura en Android.
+En la siguiente imagen se muestra una visión global por capar de la arquitectura de Android.
 
 <p align="center">
 	<img src="https://columna80.files.wordpress.com/2011/02/0013-01-pila-software-android.png" width="500" style="margin: 0 auto; display: block" />
@@ -85,7 +85,9 @@ En la siguiente imagen se muestra una visión global por capar de la arquitectur
 
 ### Versiones
 
-
+<p align="center">
+	<img src="http://pngimg.com/uploads/android_logo/android_logo_PNG20.png" width="500" style="margin: 0 auto; display: block" />
+</p>
 
 
 
