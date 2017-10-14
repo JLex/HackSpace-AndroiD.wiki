@@ -179,4 +179,7 @@ ANDROID O
 	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Android%20VERSIONS/15.%20Android%208.0%20-%20Oreo.png" width="700" style="margin: 0 auto; display: block" />
 </p>
 
+
+> [Arquitectura Interna (Detalle)](https://www.android.com/intl/es_es/history/#/marshmallow)
+
 ***
