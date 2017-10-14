@@ -180,6 +180,6 @@ ANDROID O
 </p>
 
 
-> [Arquitectura Interna (Detalle)](https://www.android.com/intl/es_es/history/#/marshmallow)
+> [Historia de Android (Detalle)](https://www.android.com/intl/es_es/history/#/marshmallow)
 
 ***
