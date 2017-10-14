@@ -85,10 +85,34 @@ En la siguiente imagen se muestra una visión global por capar de la arquitectur
 
 ### Versiones
 
+EVOLUCIÓN
 <p align="center">
-	<img src="http://pngimg.com/uploads/android_logo/android_logo_PNG20.png" width="500" style="margin: 0 auto; display: block" />
+	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Android%20VERSIONS/0.%20Evolution.png" width="700" style="margin: 0 auto; display: block" />
 </p>
 
+ANDROID A
+<p align="center">
+	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Android%20VERSIONS/1.%20Android%201.0%20-%20Apple%20pie.png" width="700" style="margin: 0 auto; display: block" />
+</p>
 
+ANDROID B
+
+
+ANDROID C
+
+ANDROID D
+
+
+ANDROID E
+
+
+ANDROID F
+
+
+
+ANDROID G
+
+
+ANDROID H
 
 ***
