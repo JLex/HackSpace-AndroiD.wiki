@@ -28,6 +28,7 @@ Android es un Sistema Operativo basado en núcleo de Linux.
 	- Automóviles
 - Desarrollado en 2003 por Android Inc., empresa que Google respaldó económicamente y en 2005 compró.
 
+
 <p align="center">
 	<img src="https://www.android.com/static/img/history/features/feature_lollipop_2.png" width="500" style="margin: 0 auto; display: block" />
 </p>
@@ -57,6 +58,11 @@ Android es un Sistema Operativo basado en núcleo de Linux.
 	- Sensor de luz
 	- Termómetro
 
+<p align="center">
+	<img src="http://rjacquez.com/wp-content/uploads/2013/08/sensor-superpowers.png" width="500" style="margin: 0 auto; display: block" />
+</p>
+
+
 ***
 
 
@@ -64,7 +70,13 @@ Android es un Sistema Operativo basado en núcleo de Linux.
 
 ### Arquitectura Interna 
 
-[Arquitectura Interna (Detalle)](https://sites.google.com/site/swcuc3m/home/android/generalidades/2-2-arquitectura-de-android)
+En la siguiente imagen se muestra una visión global por capar de la arquitectura en Android.
+
+<p align="center">
+	<img src="https://columna80.files.wordpress.com/2011/02/0013-01-pila-software-android.png" width="500" style="margin: 0 auto; display: block" />
+</p>
+
+> [Arquitectura Interna (Detalle)](https://sites.google.com/site/swcuc3m/home/android/generalidades/2-2-arquitectura-de-android)
 
 ***
 
