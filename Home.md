@@ -4,7 +4,7 @@
 	<img src="https://raw.githubusercontent.com/michaelcardoza/Frontend-CUP2017-HackSpace/master/images/hakspace-isotype.png" width="200" style="margin: 0 auto; display: block" />
 </p>
 
-Documentación que te ayudará a desarrollar los Retos de cada semana de entrenamiento.
+> Documentación que te ayudará a desarrollar los Retos de cada semana de entrenamiento.
 
 ***
 
