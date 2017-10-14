@@ -1,7 +1,8 @@
 # HackSpace Android - CUP 2017
 
-
-![logo_hackspace](https://raw.githubusercontent.com/NestorPlasencia/rm_images/master/logo_hackspace.png)
+<p align="center">
+	<img src="https://raw.githubusercontent.com/michaelcardoza/Frontend-CUP2017-HackSpace/master/images/hakspace-isotype.png" width="200" style="margin: 0 auto; display: block" />
+</p>
 
 Documentación que te ayudará a desarrollar los Retos de cada semana de entrenamiento.
 
