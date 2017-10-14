@@ -4,7 +4,7 @@
 	<img src="http://pngimg.com/uploads/android_logo/android_logo_PNG16.png" width="700" style="margin: 0 auto; display: block" />
 </p>
 
-## Historia de Android
+## _Historia de Android_
 
 - [¿Qué es Android?](#android-definicion)
 - [Características](#android-caracteristicas)
@@ -27,6 +27,10 @@ Android es un Sistema Operativo basado en núcleo de Linux.
 	- Televisores
 	- Automóviles
 - Desarrollado en 2003 por Android Inc., empresa que Google respaldó económicamente y en 2005 compró.
+
+<p align="center">
+	<img src="https://www.android.com/static/img/history/features/feature_lollipop_2.png" width="500" style="margin: 0 auto; display: block" />
+</p>
 
 ***
 
