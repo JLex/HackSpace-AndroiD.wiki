@@ -11,6 +11,8 @@
 - [Arquitectura Interna](#android-arquitectura-interna)
 - [Versiones](#android-versiones)
 
+***
+
 
 <a id="android-definicion"><a/>
 
@@ -26,6 +28,7 @@ Android es un Sistema Operativo basado en núcleo de Linux.
 	- Automóviles
 - Desarrollado en 2003 por Android Inc., empresa que Google respaldó económicamente y en 2005 compró.
 
+***
 
 
 <a id="android-caracteristicas"><a/>
@@ -50,12 +53,16 @@ Android es un Sistema Operativo basado en núcleo de Linux.
 	- Sensor de luz
 	- Termómetro
 
+***
+
 
 <a id="android-arquitectura-interna"><a/>
 
 ### Arquitectura Interna 
 
 [Arquitectura Interna (Detalle)](https://sites.google.com/site/swcuc3m/home/android/generalidades/2-2-arquitectura-de-android)
+
+***
 
 
 <a id="android-versiones"><a/>
@@ -66,3 +73,4 @@ Android es un Sistema Operativo basado en núcleo de Linux.
 
 
 
+***
