@@ -85,13 +85,13 @@ En la siguiente imagen se muestra una visión global por capar de la arquitectur
 
 ### Versiones
 
-Cada nueva versión de Android introduce mejoras y nuevas funcionalidades. 
-También corrigen bugs y errores detectados. Se identifican por una numeración. A los dos primeros dígitos de esta se le da el nombre de un postre popular en inglés. A cada versión se le agregan modificaciones, surgiendo pequeñas actualizaciones menores.
-
 <p align="center">
 	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Android%20VERSIONS/0.%20Evolution.png" width="700" style="margin: 0 auto; display: block" />
 </p>
-> Evolución Android
+
+> Cada nueva versión de Android introduce mejoras y nuevas funcionalidades. 
+También corrigen bugs y errores detectados. Se identifican por una numeración. A los dos primeros dígitos de esta se le da el nombre de un postre popular en inglés. A cada versión se le agregan modificaciones, surgiendo pequeñas actualizaciones menores.
+
 
 
 _**2008**_ (Setiembre)
