@@ -42,6 +42,8 @@ Antes de empezar a desarrollar Aplicaciones nativas para dispositivos Android de
 
 ## _JDK_
 
+El JDK (Java Development Kit) es el paquete de herramientas de Java que nos ayudará como complemento para poder desarrollar aplicaciones nativamente.
+
 <p align="center">
 	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/1.%20Descargar%20JDK.png" width="700" style="margin: 0 auto; display: block" />
 </p>
@@ -60,6 +62,8 @@ Antes de empezar a desarrollar Aplicaciones nativas para dispositivos Android de
 <a id="ide"><a/>
 
 ## _Android Studio_
+
+Android Studio es el IDE (entorno de desarrollo) que proporciona Google para desarrollar aplicaciones móviles de forma nativa en Android.
 
 <p align="center">
 	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/2.%20Descarga%20Android%20Studio.png" width="700" style="margin: 0 auto; display: block" />
