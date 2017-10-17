@@ -1,0 +1,3 @@
+AVD
+
+(Android Virtual Device)
