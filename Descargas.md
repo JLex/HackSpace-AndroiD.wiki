@@ -104,15 +104,25 @@ Antes de empezar a programar, debemos configurar nuestro entorno de desarrollo.
 
 ## _SDK_
 
-El SDK (Software Development Kit) son las herramientas que porta Android Studio para poder desarrollar aplicaciones móviles. El SDK de Android debe estar correctamente configurado antes de crear nuestro primer proyecto, para poder hacer uso de todo su potencial.
+El SDK (Software Development Kit) son las herramientas que porta Android Studio para poder desarrollar aplicaciones móviles. El SDK de Android debe estar correctamente configurado antes de crear nuestro primer proyecto, y así poder hacer uso de todo su potencial.
 
 
 <p align="center">
 <a href="https://www.youtube.com/watch?v=gR-nQVTgYi8&t=6m19s" target="_blank"><img src="https://i.pinimg.com/originals/4d/2a/2c/4d2a2c09038fabed4dcc3fd57a82a880.png" width="400" style="margin: 0 auto; display: block" ></a>
 
-> Configurar SDK
+> Configurar el SDK de Android (click en la imagen para ver tutorial).
 
 
+**_Pasos_**
 
+
+<p align="center">
+	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/0.%20Requisitos%20SO.png" width="700" style="margin: 0 auto; display: block" />
+</p>
+
+> Nose que hacer. xD
+
+
+***
 
 
