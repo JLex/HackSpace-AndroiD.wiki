@@ -117,10 +117,25 @@ El SDK (Software Development Kit) son las herramientas que porta Android Studio 
 
 
 <p align="center">
-	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/0.%20Requisitos%20SO.png" width="700" style="margin: 0 auto; display: block" />
+	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/SDK/1.%20Bienvenida.pngcom/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/0.%20Requisitos%20SO.png" width="700" style="margin: 0 auto; display: block" />
 </p>
 
-> Nose que hacer. xD
+> Click en "Configure".
+
+
+<p align="center">
+	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/SDK/2.%20SDK%20Manager.png" width="700" style="margin: 0 auto; display: block" />
+</p>
+
+> Click en "SDK Manager".
+
+
+<p align="center">
+	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/SDK/3.%20SDK%20Platforms.png" width="700" style="margin: 0 auto; display: block" />
+</p>
+
+> SDK Platforms: Seleccionar 1 o 2 versiones de las últimas disponibles. Ejemplo: "Android 7.1.1 (Nougat)"
+
 
 
 ***
