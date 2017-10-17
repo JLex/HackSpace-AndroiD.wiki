@@ -42,7 +42,7 @@ Antes de empezar a desarrollar Aplicaciones nativas para dispositivos Android de
 
 ## _JDK_
 
-El JDK (Java Development Kit) es el paquete de herramientas de Java que nos ayudará como complemento para poder desarrollar aplicaciones nativamente.
+El JDK (Java Development Kit) es el paquete de herramientas de Java. Complemento para desarrollar aplicaciones Android.
 
 <p align="center">
 	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/1.%20Descargar%20JDK.png" width="700" style="margin: 0 auto; display: block" />
@@ -94,3 +94,10 @@ Android Studio es el IDE (entorno de desarrollo) que proporciona Google para des
 
 
 ***
+
+
+<a id="configuracion"><a/>
+
+### Configuración
+
+Hola mundo :3 
