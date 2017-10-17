@@ -48,6 +48,8 @@ El JDK (Java Development Kit) es el paquete de herramientas de Java. Complemento
 	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/1.%20Descargar%20JDK.png" width="700" style="margin: 0 auto; display: block" />
 </p>
 
+> [Descargar JDK](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+> 
 > Aceptamos la licencia y descargamos el que se adapte a las características de nuestro sistema operativo. Por ejemplo: jdk-8u131-windows-x64.exe (para computadoras Windows de 64bits).
 
 
@@ -69,7 +71,9 @@ Android Studio es el IDE (entorno de desarrollo) que proporciona Google para des
 	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/2.%20Descarga%20Android%20Studio.png" width="700" style="margin: 0 auto; display: block" />
 </p>
 
-> Descargar Android Studio (el sitio de descarga reconoce automáticamente nuestro sistema operativo).
+> [Descargar Android Studio](https://developer.android.com/studio/index.html?hl=es-419)
+> 
+> El sitio de descarga reconoce automáticamente nuestro sistema operativo.
 
 
 <p align="center">
@@ -174,7 +178,8 @@ El SDK (Software Development Kit) son las herramientas que porta Android Studio 
 	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/SDK/7.%20Instalando.png" width="700" style="margin: 0 auto; display: block" />
 </p>
 
-> A concluir la instalación click en "Finish".
+> A concluir la instalación mostrará el mensaje "Done" si la instalación se realizó con éxito. 
+> Luego dar click en "Finish".
 
 
 ***
