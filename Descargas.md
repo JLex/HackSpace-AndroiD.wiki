@@ -68,13 +68,9 @@ _**Android Studio**_
 
 
 <p align="center">
-	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/4.%20JAVA_HOME.png" width="400" style="margin: 0 auto; display: block" />
-</p>
+<a href="https://www.youtube.com/watch?v=VHiGPFTLaLc" target="_blank"><img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/4.%20JAVA_HOME.png" width="400" style="margin: 0 auto; display: block" ></a>
 
-> JAVA_HOME
-
-
-<a href="https://www.youtube.com/watch?v=VHiGPFTLaLc" target="_blank"><img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/4.%20JAVA_HOME.png"></a>
+> Opcional: Configurar las variables de entorno (click en la imagen para ver tutorial).
 
 
 
