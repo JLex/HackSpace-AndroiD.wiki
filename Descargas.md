@@ -7,8 +7,8 @@
 ## _Descarga e Instalación_
 
 - [Requisitos](#requisitos-del-sistema)
-- [Descarga](#descarga-jdk-ide)
-- [Instalación](#instalacion-jdk-ide)
+- [Descarga e Instalación](#descarga-e-instalacion)
+- [Configuracion](#configuracion)
 
 ***
 
@@ -29,18 +29,18 @@ Es imprescindible tener en cuenta los requisitos de nuestro sistema operativo an
 ***
 
 
-<a id="descarga-jdk-ide"><a/>
+<a id="descarga-e-instalacion"><a/>
 
-### Descarga
+### Descarga e Instalación
 
 Antes de empezar a desarrollar Aplicaciones nativas para dispositivos Android descargaremos 2 herramientas:
-- [JDK](#descarga-jdk)
-- [Android Studio (IDE)](#descarga-ide)
+- [JDK](#jdk)
+- [Android Studio (IDE)](#ide)
 
 
-<a id="descarga-jdk"><a/>
+<a id="jdk"><a/>
 
-_**JDK**_
+## _JDK_
 
 <p align="center">
 	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/1.%20Descargar%20JDK.png" width="700" style="margin: 0 auto; display: block" />
@@ -49,9 +49,17 @@ _**JDK**_
 > Aceptamos la licencia y descargamos el que se adapte a las características de nuestro sistema operativo. Por ejemplo: jdk-8u131-windows-x64.exe (para computadoras Windows de 64bits).
 
 
-<a id="descarga-ide"><a/>
+<p align="center">
+<a href="https://www.youtube.com/watch?v=VHiGPFTLaLc" target="_blank"><img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/4.%20JAVA_HOME.png" width="400" style="margin: 0 auto; display: block" ></a>
 
-_**Android Studio**_
+> Opcional: Configurar las variables de entorno (click en la imagen para ver tutorial).
+
+
+
+***
+<a id="ide"><a/>
+
+## _Android Studio_
 
 <p align="center">
 	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/2.%20Descarga%20Android%20Studio.png" width="700" style="margin: 0 auto; display: block" />
@@ -68,15 +76,17 @@ _**Android Studio**_
 
 
 <p align="center">
-<a href="https://www.youtube.com/watch?v=VHiGPFTLaLc" target="_blank"><img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/4.%20JAVA_HOME.png" width="400" style="margin: 0 auto; display: block" ></a>
+	<img src="https://github.com/JLex/RecyclerView/blob/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/5.%20Importar%20Proyectos.png" width="400" style="margin: 0 auto; display: block" />
+</p>
 
-> Opcional: Configurar las variables de entorno (click en la imagen para ver tutorial).
-
-
-
+> Seleccionar la primera opción si has tenido instalado Android Studio anteriormente. De lo contrario, seleccionar la segunda.
 
 
+<p align="center">
+	<img src="https://github.com/JLex/RecyclerView/blob/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/6.%20Android%20Studio.png" width="700" style="margin: 0 auto; display: block" />
+</p>
+
+> Pantalla de bienvenida de Android Studio.
 
 
-`Hello`
-> Okay
+***
