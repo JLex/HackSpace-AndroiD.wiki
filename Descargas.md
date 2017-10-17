@@ -8,7 +8,7 @@
 
 - [Requisitos](#requisitos-del-sistema)
 - [Descarga e Instalación](#descarga-e-instalacion)
-- [Configuracion](#configuracion)
+- [Configuración](#configuracion)
 
 ***
 
@@ -117,14 +117,14 @@ El SDK (Software Development Kit) son las herramientas que porta Android Studio 
 
 
 <p align="center">
-	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/SDK/1.%20Bienvenida.pngcom/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/0.%20Requisitos%20SO.png" width="700" style="margin: 0 auto; display: block" />
+	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/SDK/1.%20Bienvenida.png" width="700" style="margin: 0 auto; display: block" />
 </p>
 
 > Click en "Configure".
 
 
 <p align="center">
-	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/SDK/2.%20SDK%20Manager.png" width="700" style="margin: 0 auto; display: block" />
+	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/SDK/2.%20SDK%20Manager.png" width="200" style="margin: 0 auto; display: block" />
 </p>
 
 > Click en "SDK Manager".
@@ -134,8 +134,47 @@ El SDK (Software Development Kit) son las herramientas que porta Android Studio 
 	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/SDK/3.%20SDK%20Platforms.png" width="700" style="margin: 0 auto; display: block" />
 </p>
 
-> SDK Platforms: Seleccionar 1 o 2 versiones de las últimas disponibles. Ejemplo: "Android 7.1.1 (Nougat)"
+> SDK Platforms: Seleccionar 1 o 2 versiones de las últimas disponibles. Ejemplo: "Android 7.1.1 (Nougat)".
 
+
+<p align="center">
+	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/SDK/4.%20SDK%20Tools.png" width="700" style="margin: 0 auto; display: block" />
+</p>
+
+> SDK Tools: Seleccionar
+> - Android SDK Build-Tools
+> - Android Emulator
+> - Android SDK Platforms-Tools
+> - Android SDK Tools
+> - Documentation for Android SDK
+> - Google Play services
+> - Instant Apps Development SDK
+> - Intel x86 Emulator Accelerator (HAXM installer)
+> - Support Repository
+> 
+> Finalmente click en "Apply" para realizar las descargas.
+
+
+
+<p align="center">
+	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/SDK/5.%20Licencia.png" width="700" style="margin: 0 auto; display: block" />
+</p>
+
+> Aceptar los términos y condiciones y click en "Next".
+
+
+<p align="center">
+	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/SDK/6.%20Descargando.png" width="700" style="margin: 0 auto; display: block" />
+</p>
+
+> Descarga e instalación de componentes.
+
+
+<p align="center">
+	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/SDK/7.%20Instalando.png" width="700" style="margin: 0 auto; display: block" />
+</p>
+
+> A concluir la instalación click en "Finish".
 
 
 ***
