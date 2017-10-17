@@ -1,7 +1,7 @@
 # CUP2017 Hackspace - Android
 
 <p align="center">
-	<img src="http://pngimg.com/uploads/android_logo/android_logo_PNG16.png" width="700" style="margin: 0 auto; display: block" />
+	<img src="http://www.startlr.com/wp-content/uploads/2017/01/google-workers-links-to-easy-downloading-of-latest-adb-and-fastboot.png" width="700" style="margin: 0 auto; display: block" />
 </p>
 
 ## _Descarga e Instalación_
