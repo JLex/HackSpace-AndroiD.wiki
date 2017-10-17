@@ -1,7 +1,7 @@
 # CUP2017 Hackspace - Android
 
 <p align="center">
-	<img src="http://pngimg.com/uploads/android_logo/android_logo_PNG16.png" width="700" style="margin: 0 auto; display: block" />
+	<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Android_logo_green.svg/1280px-Android_logo_green.svg.png" width="700" style="margin: 0 auto; display: block" />
 </p>
 
 ## _Historia de Android_
