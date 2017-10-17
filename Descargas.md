@@ -22,6 +22,7 @@ Es imprescindible tener en cuenta los requisitos de nuestro sistema operativo an
 <p align="center">
 	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/0.%20Requisitos%20SO.png" width="700" style="margin: 0 auto; display: block" />
 </p>
+
 > Requisitos para los sistemas operativos: Windows, Mac y Linux.
 
 
@@ -45,8 +46,7 @@ _**JDK**_
 	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/1.%20Descargar%20JDK.png" width="700" style="margin: 0 auto; display: block" />
 </p>
 
-> Aceptamos la licencia y descargamos el que se adapte a las características de nuestro sistema operativo. 
-> Ejm: jdk-8u131-windows-x64.exe (para computadoras Windows de 64bits).
+> Aceptamos la licencia y descargamos el que se adapte a las características de nuestro sistema operativo. Por ejemplo: jdk-8u131-windows-x64.exe (para computadoras Windows de 64bits).
 
 
 <a id="descarga-ide"><a/>
