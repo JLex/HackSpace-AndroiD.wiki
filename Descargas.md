@@ -60,3 +60,27 @@ _**Android Studio**_
 > Descargar Android Studio (el sitio de descarga reconoce automáticamente nuestro sistema operativo).
 
 
+<p align="center">
+	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/3.%20Te%CC%81rminos%20y%20Condiciones.png" width="700" style="margin: 0 auto; display: block" />
+</p>
+
+> Aceptar términos y condiciones. Descargar Android Studio.
+
+
+<p align="center">
+	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/4.%20JAVA_HOME.png" width="400" style="margin: 0 auto; display: block" />
+</p>
+
+> JAVA_HOME
+
+
+<a href="https://www.youtube.com/watch?v=VHiGPFTLaLc" target="_blank"><img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/4.%20JAVA_HOME.png"></a>
+
+
+
+
+
+
+
+`Hello`
+> Okay
