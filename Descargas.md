@@ -100,4 +100,19 @@ Android Studio es el IDE (entorno de desarrollo) que proporciona Google para des
 
 ### Configuración
 
-Hola mundo :3 
+Antes de empezar a programar, debemos configurar nuestro entorno de desarrollo.
+
+## _SDK_
+
+El SDK (Software Development Kit) son las herramientas que porta Android Studio para poder desarrollar aplicaciones móviles. El SDK de Android debe estar correctamente configurado antes de crear nuestro primer proyecto, para poder hacer uso de todo su potencial.
+
+
+<p align="center">
+<a href="https://www.youtube.com/watch?v=gR-nQVTgYi8&t=6m19s" target="_blank"><img src="https://i.pinimg.com/originals/4d/2a/2c/4d2a2c09038fabed4dcc3fd57a82a880.png" width="400" style="margin: 0 auto; display: block" ></a>
+
+> Configurar SDK
+
+
+
+
+
