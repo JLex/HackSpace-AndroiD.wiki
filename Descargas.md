@@ -178,7 +178,7 @@ El SDK (Software Development Kit) son las herramientas que porta Android Studio 
 	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/SDK/7.%20Instalando.png" width="700" style="margin: 0 auto; display: block" />
 </p>
 
-> A concluir la instalación mostrará el mensaje "Done" si la instalación se realizó con éxito. 
+> Al concluir la instalación mostrará el mensaje "Done" si la instalación se realizó con éxito. 
 > Luego dar click en "Finish".
 
 
