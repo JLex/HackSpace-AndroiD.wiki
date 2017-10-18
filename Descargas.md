@@ -23,7 +23,7 @@ Es imprescindible tener en cuenta los requisitos de nuestro sistema operativo an
 	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Descarga%20e%20Instalacio%CC%81n/0.%20Requisitos%20SO.png" width="700" style="margin: 0 auto; display: block" />
 </p>
 
-> Requisitos para los sistemas operativos: Windows, Mac y Linux.
+> Si tu computadora cuenta con los requisitos mencionados, puedes pasar al siguiente paso.
 
 
 ***
