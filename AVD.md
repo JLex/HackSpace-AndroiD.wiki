@@ -56,14 +56,22 @@ El AVD por sus siglas en inglés ó Dispositivo Virtual de Android, es el móvil
 > Se ha creado nuestro AVD. En la sección "Actions" podemos correr, editar o eliminar nuestro AVD.
 > Se puede crear más de un dispositivo Virtual con distintas características.
 
+***
+### Prueba
 
+<p align="center">
+	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/AVD/Prueba%201.png" width="700" style="margin: 0 auto; display: block" />
+</p>
 
+<p align="center">
+	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/AVD/Prueba%202.png" width="700" style="margin: 0 auto; display: block" />
+</p>
 
+> De esta manera podremos ver el funcionamiento de nuestros proyectos en Android Studio.
 
+***
 
-
-
-
+# + Genymotion 
 
 <p align="center">
 	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/AVD/Genymotion.png" width="300" style="margin: 0 auto; display: block" />
