@@ -14,5 +14,5 @@ _Se desarrollarán 2 Activities_
 * Botones "Iniciar sesión" y "Registrar".
 
 ## Register Activity
-* Espacio para "Nombre", "Correo", "Contraseña". (Puede agregar más campos si desea)
+* Espacio para "Nombre", "Correo" y "Contraseña". (Puede agregar más campos si desea)
 * Botón "Registrar". 
