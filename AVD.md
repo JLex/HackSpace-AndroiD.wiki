@@ -64,7 +64,7 @@ El AVD por sus siglas en inglés ó Dispositivo Virtual de Android, es el móvil
 </p>
 
 <p align="center">
-	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/AVD/Prueba%202.png" width="700" style="margin: 0 auto; display: block" />
+	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/AVD/Prueba%202.png" width="400" style="margin: 0 auto; display: block" />
 </p>
 
 > De esta manera podremos ver el funcionamiento de nuestros proyectos en Android Studio.
