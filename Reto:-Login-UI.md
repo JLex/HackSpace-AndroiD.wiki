@@ -5,7 +5,7 @@
 </p>
 
 ***
-_Se desarrollarán 2 Activities_
+_Se desarrollarán 2 Actividades_
 
 
 ## Login Activity
@@ -16,3 +16,5 @@ _Se desarrollarán 2 Activities_
 ## Register Activity
 * Espacio para "Nombre", "Correo" y "Contraseña". (Puede agregar más campos si desea)
 * Botón "Registrar". 
+
+> Cada control debe estar con su respectivo ID para darle uso en el código .java
