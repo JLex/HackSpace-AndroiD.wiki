@@ -18,3 +18,4 @@ _Se desarrollarán 2 Actividades_
 * Botón "Registrar". 
 
 > Cada control debe estar con su respectivo ID para darle uso en el código .java
+> [Consultas](https://gitter.im/HackSpaceTrujillo/Android)
