@@ -7,7 +7,7 @@
 
 ### Semana 01
 - [Activity](https://github.com/JLex/HackSpace-AndroiD/wiki/Activity)
-- [Controles]()
+- [Controles](https://github.com/JLex/HackSpace-AndroiD/wiki/Controles)
 - [Layouts]()
 - [Eventos]()
 - **[Reto: Login UI](https://github.com/JLex/HackSpace-AndroiD/wiki/Reto:-Login-UI)**
