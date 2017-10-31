@@ -79,3 +79,7 @@ El AVD por sus siglas en inglés ó Dispositivo Virtual de Android, es el móvil
 
 > Desde la versión 2.3 de Android Studio mejoró en gran manera la eficiencia del AVD nativo, pero aún así no supera al Emulador GENYMOTION que corre de manera fluida.
 > [Instalar Genymotion](https://www.youtube.com/watch?v=kOD855oC2LQ)
+
+***
+
+### [Chat de consulta](https://gitter.im/HackSpaceTrujillo/Android)
