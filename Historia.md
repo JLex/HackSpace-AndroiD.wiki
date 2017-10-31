@@ -173,3 +173,5 @@ _**2017**_ (Agosto)
 > [Historia de Android (Detalle)](https://www.android.com/intl/es_es/history/#/marshmallow)
 
 ***
+
+### [Chat de consulta](https://gitter.im/HackSpaceTrujillo/Android)
