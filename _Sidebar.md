@@ -6,7 +6,7 @@
 - [AVD](https://github.com/JLex/HackSpace-AndroiD/wiki/AVD)
 
 ### Semana 01
-- [Activity]()
+- [Activity](https://github.com/JLex/HackSpace-AndroiD/wiki/Activity)
 - [Controles]()
 - [Layouts]()
 - [Eventos]()
