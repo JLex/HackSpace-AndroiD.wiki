@@ -184,4 +184,4 @@ El SDK (Software Development Kit) son las herramientas que porta Android Studio 
 
 ***
 
-
+### [Chat de consulta](https://gitter.im/HackSpaceTrujillo/Android)
