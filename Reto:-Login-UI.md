@@ -21,4 +21,4 @@ _Se desarrollarán 2 Actividades_
 
 ***
 
-> [Consultas](https://gitter.im/HackSpaceTrujillo/Android)
+## [Consultar](https://gitter.im/HackSpaceTrujillo/Android)
