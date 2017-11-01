@@ -6,8 +6,13 @@
 
 > Documentación Android que te ayudará a desarrollar los Retos de cada semana de entrenamiento.
 >
+> Pd: No podemos ser **Android Developers** si no hacemos uso de la _documentación oficial de Android_ que nos proporciona Google.
+> 
+> [Documentación Oficial](https://developer.android.com/training/index.html)
+> 
 > ¡Éxitos!
->
+
+
 ***
 
 ### Introducción
@@ -29,3 +34,6 @@
 - [Registros]()
 - **[Reto: Registro de Usuario]()**
 ***
+
+
+### [Chat de consulta](https://gitter.im/HackSpaceTrujillo/Android)
