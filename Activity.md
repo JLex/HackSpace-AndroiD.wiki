@@ -4,7 +4,7 @@
 	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Activity/activity.png" width="700" style="margin: 0 auto; display: block" />
 </p>
 
-## [Activity Tutorial](https://www.youtube.com/watch?v=lonBmxsLukQ)
+## [Activity Tutorial](https://www.youtube.com/watch?v=lonBmxsLukQ&list=PLyh0FRAbJaTb53I4zRR7T4O-dN2O_I1Y2&index=1)
 
 ***
 
