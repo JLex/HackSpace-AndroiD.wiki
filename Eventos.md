@@ -20,7 +20,8 @@
 
 ### Definición
 
-Un evento es la acción de dar "Click" en un control. Para nuestro ejemplo, veremos como implementar un evento para un botón.
+Existen distintos tipos de eventos, en este caso explicaremos el más básico. El evento "OnClickListener" que consiste en la acción de dar un sólo "Click".
+Para nuestro ejemplo, veremos como implementarlo en un botón simple. 
 
 ***
 
@@ -31,7 +32,7 @@ Un evento es la acción de dar "Click" en un control. Para nuestro ejemplo, vere
 Las notificaciones Toast, son mensajes que aparecen por unos segundos en pantalla y su única función es indicar alguna acción realizada.
 
 <p align="center">
-	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Activity/toast.png" width="400" style="margin: 0 auto; display: block" />
+	<img src="https://raw.githubusercontent.com/JLex/RecyclerView/master/app/src/main/res/drawable/Activity/toast.png" width="700" style="margin: 0 auto; display: block" />
 </p>
 
 
