@@ -5,11 +5,13 @@
 </p>
 
 ***
-_Se desarrollarán 1 Actividad_
+_Se desarrollará 1 Actividad_
 
-Haciendo uso del proyecto de tu [primer reto](https://github.com/JLex/HackSpace-AndroiD/wiki/Reto:-Login-UI), crear otra Activity para el perfil de usuario.
+Haciendo uso del proyecto de tu [primer reto](https://github.com/JLex/HackSpace-AndroiD/wiki/Reto:-Login-UI), crea otra Activity para el perfil de usuario. Registrar a cada usuario desde **Resgiter Activity** para poder iniciar sesión en **Login Activity**. Finalmente, mostrar los datos insertados de cada usuario en **Profile Activity**.
+
+### Register Activity _(Modificar)_
+* Agregar más campos para mayor detalle: "Teléfono", "Ocupación", "Descripción", etc.
+
 
 ## Profile Activity
-
-* Espacio para "Correo" y "Contraseña".
-* Botones "Iniciar sesión" y "Registrar".
+* Mostrar datos de cada usuario registrado al iniciar sesión.
