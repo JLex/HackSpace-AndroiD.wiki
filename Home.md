@@ -32,7 +32,7 @@
 - [Tablas]()
 - [Datos]()
 - [Registros]()
-- **[Reto: Registro de Usuario]()**
+- **[Reto: Registro de Usuario](https://github.com/JLex/HackSpace-AndroiD/wiki/Reto:-Registro-de-Usuario)**
 ***
 
 
