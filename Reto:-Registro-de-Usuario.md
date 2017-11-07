@@ -14,4 +14,4 @@ Haciendo uso del proyecto de tu [primer reto](https://github.com/JLex/HackSpace-
 
 ## Profile Activity
 * Mostrar datos de cada usuario registrado al iniciar sesión.
-* Crear botón para cerrar sesión y me regrese a **Login Activity**.
+* Agregar un botón "cerrar sesión" y que luego de cerrar sesión del usuario me envíe a **Login Activity** para iniciar de nuevo.
