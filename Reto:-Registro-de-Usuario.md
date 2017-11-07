@@ -11,8 +11,7 @@ Haciendo uso del proyecto de tu [primer reto](https://github.com/JLex/HackSpace-
 
 ### Register Activity _(Modificar)_
 * Agregar más campos para mayor detalle: "Teléfono", "Ocupación", "Descripción", etc.
-* Crear botón para cerrar sesión y me regrese a **Login Activity**.
-
 
 ## Profile Activity
 * Mostrar datos de cada usuario registrado al iniciar sesión.
+* Crear botón para cerrar sesión y me regrese a **Login Activity**.
