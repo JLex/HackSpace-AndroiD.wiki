@@ -27,3 +27,10 @@ SQLite es un motor de bases de datos muy ligero y además de código abierto. Es
 
 SQLite es una tecnología cómoda para los dispositivos móviles.
 Su simplicidad, rapidez y usabilidad permiten un desarrollo muy amigable.
+
+
+
+
+***
+
+### [Chat de consulta](https://gitter.im/HackSpaceTrujillo/Android)
