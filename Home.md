@@ -28,7 +28,7 @@
 - **[Reto: Login UI](https://github.com/JLex/HackSpace-AndroiD/wiki/Reto:-Login-UI)**
 ***
 ### Semana 02
-- [SQLite]()
+- [SQLite](https://github.com/JLex/HackSpace-AndroiD/wiki/SQLite)
 - [Tablas]()
 - [Datos]()
 - [Registros]()
