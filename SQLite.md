@@ -10,7 +10,7 @@
 
 ## SQLite
 
-SQLite es un motor de bases de datos muy ligero y además de código abierto. Esto me permite mantener almacenamiento de información de forma sencilla.
+SQLite es sistema de gestión de Bases de Datos relacional _muy ligero_, escrito en C y además de _código abierto_. Esto me permite mantener almacenamiento de información de forma sencilla. Forma integral del programa y se guarda como un único fichero en host.
 
 ### ¿Cuál es su diferencia con otros gestores de Bases de Datos?
 
@@ -23,12 +23,26 @@ SQLite es un motor de bases de datos muy ligero y además de código abierto. Es
 * **Código abierto:** Está disponible al dominio público de los desarrolladores al igual que sus archivos de compilación e instrucciones de escalabilidad.
 
 
+***
+
+### VENTAJAS
+* Ocupa muy poco espacio en disco y memoria
+* Muy eficiente y rápido
+* Multiplataforma
+* Sin administración / configuración
+* Dominio público (sin costo)
+
+### DESVENTAJAS
+* No admite cláusulas anidadas (where)
+* No existen usuarios (no acceso simultáneo por parte de varios usuarios a la vez)
+* Falta de clave foránea cuando se crea en modo consola
+
+***
+
 ### CONCLUSIÓN
 
 SQLite es una tecnología cómoda para los dispositivos móviles.
 Su simplicidad, rapidez y usabilidad permiten un desarrollo muy amigable.
-
-
 
 
 ***
