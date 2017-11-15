@@ -19,6 +19,8 @@ Ejm:
 
 `curso = 'IOS' // La variable de tipo val cambió su valor. :(`
 
+***
+
 > Lectura Recomendada: [Variables en Kotlin, diferencias con Java. var vs val](https://devexperto.com/variables-kotlin/)
 
 ***
