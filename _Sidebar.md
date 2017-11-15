@@ -18,3 +18,10 @@
 - [Insertar](https://github.com/JLex/HackSpace-AndroiD/wiki/Insertar)
 - [Buscar](https://github.com/JLex/HackSpace-AndroiD/wiki/Buscar)
 - **[Reto: Registro de Usuario](https://github.com/JLex/HackSpace-AndroiD/wiki/Reto:-Registro-de-Usuario)**
+
+### Semana 03
+- [SQLite](https://github.com/JLex/HackSpace-AndroiD/wiki/SQLite)
+- [Tablas](https://github.com/JLex/HackSpace-AndroiD/wiki/Tablas)
+- [Insertar](https://github.com/JLex/HackSpace-AndroiD/wiki/Insertar)
+- [Buscar](https://github.com/JLex/HackSpace-AndroiD/wiki/Buscar)
+- **[Reto: Registro de Usuario](https://github.com/JLex/HackSpace-AndroiD/wiki/Reto:-Registro-de-Usuario)**
