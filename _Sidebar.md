@@ -20,7 +20,7 @@
 - **[Reto: Registro de Usuario](https://github.com/JLex/HackSpace-AndroiD/wiki/Reto:-Registro-de-Usuario)**
 
 ### Semana 03
-- [¿Qué es Kotlin?](https://github.com/JLex/HackSpace-AndroiD/wiki/SQLite)
+- [Definición y configuración de Kotlin en Android Studio](https://github.com/JLex/HackSpace-AndroiD/wiki/Definici%C3%B3n-y-configuraci%C3%B3n-de-Kotlin-en-Android-Studio)
 - [Tablas](https://github.com/JLex/HackSpace-AndroiD/wiki/Tablas)
 - [Insertar](https://github.com/JLex/HackSpace-AndroiD/wiki/Insertar)
 - [Buscar](https://github.com/JLex/HackSpace-AndroiD/wiki/Buscar)
