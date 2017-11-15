@@ -25,4 +25,4 @@
 - [Clases](https://github.com/JLex/HackSpace-AndroiD/wiki/Clases)
 - [Lambdas y el evento setOnClickListener](https://github.com/JLex/HackSpace-AndroiD/wiki/Lambdas-y-el-evento-setOnClickListener)
 - [Funciones de extensión](https://github.com/JLex/HackSpace-AndroiD/wiki/Funciones-de-extensi%C3%B3n)
-- **[Reto: Login y registro en Kotlin]()**
+- **[Reto 3: Login y registro en Kotlin](https://github.com/JLex/HackSpace-AndroiD/wiki/Reto-3)**
