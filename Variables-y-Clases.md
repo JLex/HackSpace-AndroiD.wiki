@@ -31,7 +31,7 @@ Ejm:
 
 ***
 
-> Lectura Recomendada: [Variables en Kotlin, diferencias con Java. var vs val](https://devexperto.com/variables-ko/tlin/)
+> Lectura Recomendada: [Variables en Kotlin, diferencias con Java. var vs val](https://devexperto.com/variables-kotlin/)
 
 
 ***
