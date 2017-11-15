@@ -7,5 +7,5 @@ Ejm:
 `btn_ingresar.setOnClickListener { //your code here! }`
 
 
-> [Cómo funcionan las lambdas en Kotlin. Transformación del setOnClickListener ](https://devexperto.com/funcionamiento-lambdas-kotlin/)
+> Lectura recomendada: [Cómo funcionan las lambdas en Kotlin. Transformación del setOnClickListener ](https://devexperto.com/funcionamiento-lambdas-kotlin/)
 
