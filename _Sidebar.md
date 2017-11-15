@@ -21,7 +21,8 @@
 
 ### Semana 03
 - [Definición y configuración de Kotlin en Android Studio](https://github.com/JLex/HackSpace-AndroiD/wiki/Definici%C3%B3n-y-configuraci%C3%B3n-de-Kotlin-en-Android-Studio)
-- [Tablas](https://github.com/JLex/HackSpace-AndroiD/wiki/Tablas)
-- [Insertar](https://github.com/JLex/HackSpace-AndroiD/wiki/Insertar)
-- [Buscar](https://github.com/JLex/HackSpace-AndroiD/wiki/Buscar)
+- [Variables](https://github.com/JLex/HackSpace-AndroiD/wiki/Variables)
+- [Clases](https://github.com/JLex/HackSpace-AndroiD/wiki/Clases)
+- [Funciones de extensión](https://github.com/JLex/HackSpace-AndroiD/wiki/Lambdas-y-el-evento-setOnClickListener)
+- [Lambdas y el evento setOnClickListener](https://github.com/JLex/HackSpace-AndroiD/wiki/Funciones-de-extensi%C3%B3n)
 - **[Reto: Registro de Usuario](https://github.com/JLex/HackSpace-AndroiD/wiki/Reto:-Registro-de-Usuario)**
